@@ -7,7 +7,7 @@
     console.log(college);  //works
 }
     console.log(college);  //works
-        console.log(college);  //works
+        console.log("rudra");  //works
 
 
 
